@@ -20,7 +20,7 @@ namespace MyZenonAddIn.Core
         private readonly string _logDirectory;
         private readonly object _lockObject = new object();
         private readonly Dictionary<string, StreamWriter> _logFiles;
-        private readonly Timer _flushTimer;
+        private readonly System.Threading.Timer _flushTimer;
 
         public DataLogger(IProject project, string logDirectory = null)
         {
@@ -32,7 +32,7 @@ namespace MyZenonAddIn.Core
             Directory.CreateDirectory(_logDirectory);
             
             // Setup flush timer (flush every 30 seconds)
-            _flushTimer = new Timer(FlushAllLogs, null, TimeSpan.FromSeconds(30), TimeSpan.FromSeconds(30));
+            _flushTimer = new System.Threading.Timer(FlushAllLogs, null, TimeSpan.FromSeconds(30), TimeSpan.FromSeconds(30));
             
             Logger.Info($"Data logger initialized. Log directory: {_logDirectory}");
         }
@@ -405,21 +405,5 @@ namespace MyZenonAddIn.Core
         public long FileSizeBytes { get; set; }
     }
 
-    /// <summary>
-    /// Simple timer class for .NET Framework compatibility
-    /// </summary>
-    public class Timer : IDisposable
-    {
-        private readonly System.Threading.Timer _timer;
 
-        public Timer(TimerCallback callback, object state, TimeSpan dueTime, TimeSpan period)
-        {
-            _timer = new System.Threading.Timer(callback, state, dueTime, period);
-        }
-
-        public void Dispose()
-        {
-            _timer?.Dispose();
-        }
-    }
 }

@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.10.35013.160
@@ -68,6 +68,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AddInSampleLibraryTests", "AddInSampleLibraryTests", "{956928DD-5449-46C2-B70B-F6100AF0BF9B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddInSampleLibraryTests", "AddInSampleLibraryTests\AddInSampleLibraryTests.csproj", "{E71944AF-D6AB-407B-92C6-5E0CE0EED34D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyZenonAddIn", "MyZenonAddIn\MyZenonAddIn.csproj", "{A1234567-89AB-CDEF-0123-456789ABCDEF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DynamicFilterSample", "DynamicFilterSample\DynamicFilterSample.csproj", "{0449050D-513A-40BA-A23E-D14D278C8F0A}"
 EndProject
@@ -195,6 +197,10 @@ Global
 		{E71944AF-D6AB-407B-92C6-5E0CE0EED34D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E71944AF-D6AB-407B-92C6-5E0CE0EED34D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E71944AF-D6AB-407B-92C6-5E0CE0EED34D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-89AB-CDEF-0123-456789ABCDEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-89AB-CDEF-0123-456789ABCDEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-89AB-CDEF-0123-456789ABCDEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-89AB-CDEF-0123-456789ABCDEF}.Release|Any CPU.Build.0 = Release|Any CPU
 		{0449050D-513A-40BA-A23E-D14D278C8F0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{0449050D-513A-40BA-A23E-D14D278C8F0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0449050D-513A-40BA-A23E-D14D278C8F0A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
